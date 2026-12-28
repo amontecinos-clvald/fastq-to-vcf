@@ -1,0 +1,1 @@
+DEMO PASS: planted SNP recovered, both diploid genotypes correct, no unexpected PASS variants

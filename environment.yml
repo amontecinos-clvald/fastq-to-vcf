@@ -1,0 +1,11 @@
+name: fastq-to-vcf
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - bwa=0.7.17
+  - fastp=0.23.4
+  - samtools=1.21
+  - bcftools=1.21

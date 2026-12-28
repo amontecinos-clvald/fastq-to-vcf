@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+results/
+*.log
+examples/generated/
+
+!examples/synthetic-input/*.fastq

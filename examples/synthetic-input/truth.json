@@ -1,0 +1,10 @@
+{
+  "chrom": "toy_chr",
+  "pos": 1201,
+  "ref": "T",
+  "alt": "A",
+  "genotypes": {
+    "REF": "0/0",
+    "ALT": "1/1"
+  }
+}

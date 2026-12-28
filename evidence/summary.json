@@ -1,0 +1,48 @@
+{
+  "version": "0.1.1",
+  "status": "COMPLETE",
+  "samples": [
+    {
+      "sample_id": "REF",
+      "raw_pairs": 431,
+      "clean_pairs": 431,
+      "usable_alignments": 862
+    },
+    {
+      "sample_id": "ALT",
+      "raw_pairs": 431,
+      "clean_pairs": 431,
+      "usable_alignments": 862
+    }
+  ],
+  "warnings": [],
+  "parameters": {
+    "reference": "PORTFOLIO_ROOT/resultados/P02/P02_v0.1.1_20261208_131849_rS1l82/demo/data/reference.fa",
+    "samples": "PORTFOLIO_ROOT/resultados/P02/P02_v0.1.1_20261208_131849_rS1l82/demo/data/samples.tsv",
+    "out": "PORTFOLIO_ROOT/resultados/P02/P02_v0.1.1_20261208_131849_rS1l82/demo/run",
+    "ploidy": 2,
+    "threads": 2,
+    "sort_memory_mb": 256,
+    "min_mapq": 20,
+    "min_baseq": 20,
+    "max_depth": 1000,
+    "min_qual": 30,
+    "min_read_length": 50,
+    "plan": false
+  },
+  "tools": {
+    "fastp": "fastp 1.0.1",
+    "bwa": "Program: bwa (alignment via Burrows-Wheeler transformation)\nVersion: 0.7.19-r1273\nContact: Heng Li <hli@ds.dfci.harvard.edu>\n\nUsage:   bwa <command> [options]\n\nCommand: index         index sequences in the FASTA format\n         mem           BWA-MEM algorithm\n         fastmap       identify super-maximal exact matches\n         pemerge       merge overlapping paired ends (EXPERIMENTAL)\n         aln           gapped/ungapped alignment\n         samse         generate alignment (single ended)\n         sampe         generate alignment (paired ended)\n         bwasw         BWA-SW for long queries (DEPRECATED)\n\n         shm           manage indices in shared memory\n         fa2pac        convert FASTA to PAC format\n         pac2bwt       generate BWT from PAC\n         pac2bwtgen    alternative algorithm for generating BWT\n         bwtupdate     update .bwt to the new format\n         bwt2sa        generate SA from BWT and Occ\n\nNote: To use BWA, you need to first index the genome with `bwa index'.\n      There are three alignment algorithms in BWA: `mem', `bwasw', and\n      `aln/samse/sampe'. If you are not sure which to use, try `bwa mem'\n      first. Please `man ./bwa.1' for the manual.",
+    "samtools": "samtools 1.22.1\nUsing htslib 1.22.1\nCopyright (C) 2025 Genome Research Ltd.\n\nSamtools compilation details:\n    Features:       build=configure curses=yes \n    CC:             gcc\n    CPPFLAGS:       -frelease  -Wdate-time -D_FORTIFY_SOURCE=3\n    CFLAGS:         -g -O2 -Werror=implicit-function-declaration -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ffile-prefix-map=\\xabBUILDPATH\\xbb=. -flto=auto -ffat-lto-objects -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fdebug-prefix-map=\\xabBUILDPATH\\xbb=/usr/src/samtools-1.22.1-1\n    LDFLAGS:        -Wl,-Bsymbolic-functions -flto=auto -ffat-lto-objects -Wl,-z,relro -Wl,-z,now\n    HTSDIR:         \n    LIBS:           \n    CURSES_LIB:     -lcurses\n\nHTSlib compilation details:\n    Features:       build=configure libcurl=yes S3=yes GCS=yes libdeflate=yes lzma=yes bzip2=yes plugins=yes plugin-path=/usr/local/lib/htslib:/usr/local/libexec/htslib:/usr/lib/x86_64-linux-gnu/htslib: htscodecs=1.6.1\n    CC:             gcc\n    CPPFLAGS:       -I. -DSAMTOOLS=1 -Wdate-time -D_FORTIFY_SOURCE=3\n    CFLAGS:         -g -O2 -Werror=implicit-function-declaration -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  -flto=auto -ffat-lto-objects -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fdebug-prefix-map=/build/htslib-cXQAsA/htslib-1.22.1+ds2=/usr/src/htslib-1.22.1+ds2-1 -ffat-lto-objects -ffat-lto-objects\n    LDFLAGS:        -Wl,-Bsymbolic-functions -flto=auto -ffat-lto-objects -Wl,-z,relro -Wl,-z,now -Wl,-flto -fvisibility=hidden -ffat-lto-objects -fvisibility=hidden -rdynamic\n\nHTSlib URL scheme handlers present:\n    built-in:\t file, preload, data\n    libcurl:\t smtps, gophers, rtmp, wss, rtmpe, rtmpt, rtmpte, ldaps, smb, rtsp, tftp, smtp, pop3, smbs, imaps, pop3s, ws, ftps, ftp, gopher, imap, http, https, sftp, ldap, rtmps, rtmpts, dict, scp, mqtt, telnet\n    Amazon S3:\t s3+https, s3, s3+http\n    S3 Multipart Upload:\t s3w+https, s3w+http, s3w\n    Google Cloud Storage:\t gs+http, gs+https, gs\n    crypt4gh-needed:\t crypt4gh\n    mem:\t mem",
+    "bcftools": "bcftools 1.20\nUsing htslib 1.20\nCopyright (C) 2024 Genome Research Ltd.\nLicense Expat: The MIT/Expat license\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law."
+  },
+  "reference": {
+    "contigs": 1,
+    "bases": 2400
+  },
+  "variants": {
+    "normalized": 1,
+    "tagged": 1,
+    "pass": 1
+  }
+}
